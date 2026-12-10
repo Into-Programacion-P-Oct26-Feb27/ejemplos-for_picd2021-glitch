@@ -16,11 +16,13 @@ public class Ejemplo001 {
      */
     public static void main(String[] args) {
         String cadenaFinal = "";
-        for (int i = 1; i <= 10; i++) {
+        for (int i = 10; i <= 10; i++) {
             
             cadenaFinal = String.format("%s%d", 
                     cadenaFinal,i);
         }
+        /*No se ingresa porque la condicion para terminar es <=10 y se inicializa
+        el contador en 10*/
         
         for (int i = 1; i < 11; i++) {
             cadenaFinal = String.format("%s%d", 
